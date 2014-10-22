@@ -1,4 +1,4 @@
-# /update
+# /regions/rnv/modules/news/numberOfEntries 
 ## Nutzen
 Prüft vermutlich die Anzahl der neuen Newsbeiträge. Gibt die Anzahl neuer Beiträge im Format `{number:"19"}` zurück.
 
