@@ -27,7 +27,7 @@ Vermutlich reiner Trackingparameter. Gibt an, über welchen Menüpunkt der Query
 Keine der Header sind notwendig, die App sendet sie dennoch.
 
 ## Beisipelrequest (curl)
-   curl 'http://rnv.the-agent-factory.de:8080/easygo2/rest/regions/rnv/modules/stationmonitor/element?hafasID=116$-1&transportFilter=4&time=null&uiSource=LINE' \
+    curl 'http://rnv.the-agent-factory.de:8080/easygo2/rest/regions/rnv/modules/stationmonitor/element?hafasID=116$-1&transportFilter=4&time=null&uiSource=LINE' \
     -H 'User-Agent: easy.GO Client Android v1.2.1 (Mozilla/5.0 (Linux; Android 4.4.4; Nexus 4 Build/KTU84Q) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/33.0.0.0 Mobile Safari/537.36)' \
     -H 'Accept-Language: de' \
     -H 'Accept: application/json'
