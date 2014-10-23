@@ -7,3 +7,5 @@ Die RNV-App ist in der Lage die Verspätungsinformationen einzelner Straßenbahn
 [/regions/rnv/modules/news/numberOfEntries](/silsha/rnv-api/wiki/regions-rnv-modules-news-numberOfEntries) (Anzahl neuer Newseinträge)
 
 [/regions/rnv/modules/stationmonitor/element](/silsha/rnv-api/wiki/regions-rnv-modules-stationmonitor-element) (Abfahrten einer Haltestelle abfragen)
+
+[/regions/rnv/modules/news/](/silsha/rnv-api/wiki/regions-rnv-modules-news) (Alle Newsbeiträge abfragen)
