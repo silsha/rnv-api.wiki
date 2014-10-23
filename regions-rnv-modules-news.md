@@ -13,7 +13,7 @@ Keine.
 
 
 ## Bespielresponse
-        [
+    [
       {
         "title": "MA: Umleitung der Buslinie 50",
         "text": "( 23.10.2014 17:04 ) Von Mo, 27.10., bis Do, 30.10., wird die Buslinie 50 Richtung Sandhofen ab der Hst. Friedrichstraße ohne Halt über die Casterfeldstr zur Hst. SAP Arena S-Bahnhof umgeleitet. Die Hst. Neckarau Friedhof, Im Morchhof und Mallaustraße entfallen in dieser Richtung. ",
