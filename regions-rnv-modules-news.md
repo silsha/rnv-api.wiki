@@ -6,13 +6,15 @@ Alle Newsbeiträge abfragen
 Keine.
 
 ## Beisipelrequest (curl)
+```sh
     curl 'http://rnv.the-agent-factory.de:8080/easygo2/rest/regions/rnv/modules/news/' \
     -H 'User-Agent: easy.GO Client Android v1.2.1 (Mozilla/5.0 (Linux; Android 4.4.4; Nexus 4 Build/KTU84Q) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/33.0.0.0 Mobile Safari/537.36)' \
     -H 'Accept-Language: de' \
     -H 'Accept: application/json'
-
+```
 
 ## Bespielresponse
+```json
     [
       {
         "title": "MA: Umleitung der Buslinie 50",
@@ -295,3 +297,4 @@ Keine.
         "elementID": 868
       }
     ]
+```
