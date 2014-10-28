@@ -36,13 +36,15 @@ Eindeutige ID der Tour? Wert kann aus Wert kann aus [/regions/rnv/modules/statio
 Uhrzeit.
 
 ## Beisipelrequest (curl)
+```sh
     curl 'http://rnv.the-agent-factory.de:8080/easygo2/rest/regions/rnv/modules/lines?hafasID=116&lineID=4&stopIndex=0&tourType=454AUS&tourID=3101812137&time=20%3A04' \
     -H 'User-Agent: easy.GO Client Android v1.2.1 (Mozilla/5.0 (Linux; Android 4.4.4; Nexus 4 Build/KTU84Q) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/33.0.0.0 Mobile Safari/537.36)' \
     -H 'Accept-Language: de' \
     -H 'Accept: application/json'
-
+```
 
 ## Bespielresponse
+```json
     {
       "ticker": "",
       "predictedTimeList": [
@@ -117,3 +119,4 @@ Uhrzeit.
       ],
       "validFromIndex": -1
     }
+```
