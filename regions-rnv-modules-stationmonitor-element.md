@@ -12,16 +12,19 @@ Vermutlich die ID der Haltestelle.
 `transportFilter=4`
 
 Filter nach Liniennummer (hier die Straßenbahn Linie 4)
+Dieser Parameter ist optional
 
 ### time
 `time=null`
 
 Uhrzeit. Wenn null wird die aktuelle Uhrzeit verwendet.
+Muss gesetzt werden, 'null' ist in dem Fall aber ausreichend.
 
 ### uiSource
 `uiSource=LINE`
 
 Vermutlich reiner Trackingparameter. Gibt an, über welchen Menüpunkt der Query aufgerufen wurde.
+Dieser Parameter ist Optional.
 
 ### Header: User-Agent
 Keine der Header sind notwendig, die App sendet sie dennoch.
