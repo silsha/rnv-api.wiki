@@ -11,7 +11,7 @@ Vermutlich die ID der Haltestelle.
 ### transportFilter
 `transportFilter=4`
 
-Filter nach Liniennummer (hier die Straßenbahn Linie 4)
+Filter nach Liniennummer (hier die Straßenbahn Linie 4).
 Dieser Parameter ist optional
 
 ### time
