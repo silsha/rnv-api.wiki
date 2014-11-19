@@ -6,7 +6,7 @@ Gibt ein JSON mit den nächsten Abfahrten an der gewählten Station aus.
 ### hafasID
 `?hafasID=116$-1`
 
-Vermutlich die ID der Haltestelle (in diesem Fall der Berliner Platz in Ludwigshafen)
+Vermutlich die ID der Haltestelle.
 
 ### transportFilter
 `transportFilter=4`
