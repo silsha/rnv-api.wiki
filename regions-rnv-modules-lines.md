@@ -8,7 +8,7 @@ Zu beachten ist, dass nicht alle Haltestellen auf der Route ausgegeben werden. D
 ### hafasID
 `?hafasID=116`
 
-Vermutlich die ID der Haltestelle?
+ID der Haltestelle. Zu finden in der [Haltestellenliste](/silsha/rnv-api/wiki/regions-rnv-modules-stations-packages-1).
 
 ### lineID
 `lineID=4`
