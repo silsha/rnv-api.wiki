@@ -6,7 +6,8 @@ Gibt ein JSON mit den nächsten Abfahrten an der gewählten Station aus.
 ### hafasID
 `?hafasID=116$-1`
 
-Vermutlich die ID der Haltestelle.
+ID der Haltestelle. Zu finden in der [Haltestellenliste](/silsha/rnv-api/wiki/regions-rnv-modules-stations-packages-1). Welchen Nutzen `$-1` hat ist noch nicht bekannt.
+Dieser Parameter ist notwendig.
 
 ### transportFilter
 `transportFilter=4`
