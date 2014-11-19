@@ -1,1 +1,1 @@
-Die Dokumentation steht unter Creative Commons CC-BY. Ergänzungen sind erwünscht.
+The **content** of the site (i.e., blog posts and page content) is licensed under a [Creative Commons Attribution License](https://creativecommons.org/licenses/by/4.0/): you may use it, but you must give attribution.
