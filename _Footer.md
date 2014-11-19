@@ -1,0 +1,1 @@
+Die Dokumentation steht unter Creative Commons CC-BY. Ergänzungen sind erwünscht.
