@@ -2,6 +2,8 @@ Die RNV-App ist in der Lage die Verspätungsinformationen einzelner Straßenbahn
 
 [/update](/silsha/rnv-api/wiki/update) (Nutzen unbekannt)
 
+[/regions/rnv/modules/stations/packages/1](/silsha/rnv-api/wiki/regions-rnv-modules-stations-packages-1) (Abfragen aller Haltestellen samt hafasID (notwendig für die folgenden beiden Requests))
+
 [/regions/rnv/modules/stationmonitor/element](/silsha/rnv-api/wiki/regions-rnv-modules-stationmonitor-element) (Abfahrten einer Haltestelle abfragen)
 
 [/regions/rnv/modules/lines](/silsha/rnv-api/wiki/regions-rnv-modules-lines) (Haltestellen einer Linie abfragen)
