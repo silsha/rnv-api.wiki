@@ -1,4 +1,4 @@
-# /regions/rnv/modules/ticker/numberOfEntries 
+# /regions/rnv/modules/stationmonitor/element
 ## Nutzen
 Gibt ein JSON mit den nächsten Abfahrten an der gewählten Station aus.
 
