@@ -1,4 +1,4 @@
-# /regions/rnv/modules/ticker/numberOfEntries 
+# /regions/rnv/modules/ticker/numberOfNewEntries 
 ## Nutzen
 Prüft Anzahl der Tickereinträge. Gibt die Anzahl neuer Einträge im Format `{number:"19"}` zurück.
 
