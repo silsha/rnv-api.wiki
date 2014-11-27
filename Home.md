@@ -10,7 +10,7 @@ Die RNV-App ist in der Lage die Verspätungsinformationen einzelner Straßenbahn
 
 [/regions/rnv/modules/ticker/numberOfNewEntries](/silsha/rnv-api/wiki/regions-rnv-modules-ticker-numberOfNewEntries) (Anzahl neuer Tickereinträge)
 
-[/regions/rnv/modules/news/numberOfEntries](/silsha/rnv-api/wiki/regions-rnv-modules-news-numberOfEntries) (Anzahl neuer Newseinträge)
+[/regions/rnv/modules/news/numberOfNewEntries](/silsha/rnv-api/wiki/regions-rnv-modules-news-numberOfNewEntries) (Anzahl neuer Newseinträge)
 
 [/regions/rnv/modules/news/](/silsha/rnv-api/wiki/regions-rnv-modules-news) (Alle Newsbeiträge abfragen)
 
