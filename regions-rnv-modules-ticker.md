@@ -15,7 +15,31 @@ Keine.
 
 ## Bespielresponse
 ```json
-    []
+    [
+      {
+        "title": "Achtung: Umleitung!\r\nDie Linie 76 fährt\r\nab Freitag den 19 Juni\r\nUmleitung!\r\nSiehe Fahrgastinfo!!",
+        "text": "",
+        "validFrom": 1434869508543,
+        "oldNews": false,
+        "dateAsString": "21.06.2015",
+        "lines": "Linie: 76",
+        "seperatedLines": [
+          "76"
+        ],
+        "elementID": 7852
+      },
+      {
+        "title": "Achtung: Gleiserneuerung! Ernst-Walz-Brücke gesperrt! Ersatzverkehr ist eingerichtet! Bitte Aushänge beachten. Infos unter: www.rnv-online.de",
+        "text": "",
+        "validFrom": 1434869508543,
+        "oldNews": false,
+        "dateAsString": "21.06.2015",
+        "lines": "Linie: 21,24",
+        "seperatedLines": [
+          "21",
+          "24"
+        ],
+        "elementID": 7851
+      }
+    ]
 ```
-
-Vermutlich wie bei [/regions/rnv/modules/news/](/silsha/rnv-api/wiki/regions-rnv-modules-news), hatte bisher nur leere Responses bekommen.
